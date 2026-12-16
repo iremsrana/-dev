@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ege ve Likya Rotaları iletişim bilgileri ve kişiye özel rota önerisi talep formu.">
+  <title>Ege &amp; Likya Rotaları | İletişim</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Ege &amp; <span>Likya</span></a>
+      <nav class="main-nav" aria-label="Ana Menü">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="rotalar.html">Rotalar</a></li>
+          <li><a href="rehber.html">Gezi Rehberi</a></li>
+          <li><a href="iletisim.html" class="active" aria-current="page">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>İletişim &amp; Rota Önerisi</h1>
+        <p>Sorularınız veya gezi planınıza uygun rota önerisi almak için aşağıdaki formu doldurabilirsiniz.</p>
+      </div>
+    </section>
+
+    <section id="form" class="section">
+      <div class="container grid-2">
+        <!-- İletişim Bilgileri -->
+        <div>
+          <header class="section-header">
+            <h2>Bize Ulaşın</h2>
+            <p>Yeni koy önerileri, parkur güncellemeleri veya gezi planlama desteği için yazabilirsiniz.</p>
+          </header>
+
+          <div class="info-box">
+            <h3>İletişim Kanalları</h3>
+            <ul>
+              <li><strong>E-posta:</strong> bilgi@egelikya.example</li>
+              <li><strong>Telefon:</strong> +90 (242) 000 00 00</li>
+              <li><strong>Merkez:</strong> Kaş / Antalya, Türkiye</li>
+              <li><strong>Yanıt Süresi:</strong> Hafta içi 24 saat içinde</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- HTML5 İletişim ve Rota Bilgi Formu -->
+        <form class="form-card" action="#" method="post">
+          <fieldset>
+            <legend>Kişisel Bilgiler</legend>
+
+            <div class="form-group">
+              <label for="ad-soyad">Ad Soyad *</label>
+              <input type="text" id="ad-soyad" name="ad_soyad" placeholder="Örn. Zeynep Yılmaz" required>
+            </div>
+
+            <div class="form-group">
+              <label for="eposta">E-posta Adresi *</label>
+              <input type="email" id="eposta" name="eposta" placeholder="ornek@eposta.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="telefon">Telefon (İsteğe bağlı)</label>
+              <input type="tel" id="telefon" name="telefon" placeholder="05XX XXX XX XX">
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Gezi Tercihleriniz</legend>
+
+            <div class="form-group">
+              <label for="bolge">İlgilendiğiniz Bölge *</label>
+              <select id="bolge" name="bolge" required>
+                <option value="">Seçiniz...</option>
+                <option value="kekova">Kaş – Kekova Parkuru</option>
+                <option value="datca">Datça – Knidos Hattı</option>
+                <option value="patara">Patara Antik Kenti</option>
+                <option value="karma">Karma Ege &amp; Likya Planı</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="tarih">Planlanan Başlangıç Tarihi</label>
+              <input type="date" id="tarih" name="tarih">
+            </div>
+
+            <div class="form-group">
+              <span>Gezi Temposu</span>
+              <div class="radio-group">
+                <label class="radio-option">
+                  <input type="radio" name="tempo" value="sakin" checked> Sakin / Dinlenme
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="tempo" value="yuruyus"> Doğa Yürüyüşü
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="tempo" value="kultur"> Tarih &amp; Kültür
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="mesaj">Notunuz veya Sorunuz *</label>
+              <textarea id="mesaj" name="mesaj" rows="4" placeholder="Kaç kişilik bir gezi planlıyorsunuz?" required></textarea>
+            </div>
+
+            <label class="checkbox-option">
+              <input type="checkbox" name="onay" required>
+              <span>Paylaştığım bilgilerin rota önerisi amacıyla kullanılmasını onaylıyorum.</span>
+            </label>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Formu Gönder</button>
+            <button type="reset" class="btn btn-secondary">Temizle</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Ege &amp; Likya Rotaları</h3>
+          <p>Güneybatı Türkiye’nin doğa yürüyüşü, kıyı keşfi ve antik tarih rotaları.</p>
+        </div>
+        <div>
+          <h4>Sayfalar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="rotalar.html">Rotalar</a></li>
+            <li><a href="rehber.html">Gezi Rehberi</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hızlı Bağlantılar</h4>
+          <ul class="footer-links">
+            <li><a href="rotalar.html#tablo">Rota Karşılaştırması</a></li>
+            <li><a href="rehber.html#canta">Çanta Listesi</a></li>
+            <li><a href="iletisim.html#form">Rota Önerisi Formu</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ege &amp; Likya Rotaları. Tüm hakları saklıdır.</span>
+        <span>Web Teknolojileri Dönem Ödevi (HTML5 &amp; CSS3)</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
